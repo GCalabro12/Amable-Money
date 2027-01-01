@@ -11,14 +11,14 @@
       "etiqueta": "nuevas hoy"
     },
     {
-      "valor": 20,
-      "etiqueta": "facturas 2026"
+      "valor": 0,
+      "etiqueta": "facturas 2027"
     },
     {
       "valor": 25,
       "etiqueta": "en el registro"
     }
   ],
-  "actualizado": "2026-12-31T06:22:11+01:00",
+  "actualizado": "2027-01-01T10:39:33+01:00",
   "frecuencia_horas": 24
 }
